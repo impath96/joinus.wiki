@@ -7,3 +7,6 @@ Welcome to the joinus wiki!
  4. [ERD 다이어그램](https://user-images.githubusercontent.com/99869666/182095430-28512fdc-142c-49a5-996e-10c1716dc961.png)
  5. [회의록]
  6. [유스케이스]
+
+* Update version
+
